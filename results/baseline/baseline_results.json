@@ -1,0 +1,19 @@
+{
+    "experiment": "Baseline_official_DIN",
+    "dataset": "MicroLens_1M_x2",
+    "auc": 0.7672484004765668,
+    "logloss": 0.42400729098799417,
+    "train_rows": 6155540,
+    "valid_rows": 340220,
+    "din_embedding_dim": 32,
+    "best_epoch": 4,
+    "epochs_completed": 7,
+    "din_seconds": 3578.301,
+    "total_training_seconds": 3578.301,
+    "trainable_parameters": 4567298,
+    "frozen_parameters": 0,
+    "official_commit": "0a61d58fd661fdd2a1a3e91c7d0d8321a8de4b20",
+    "validation_shuffle": false,
+    "catalogue_sha256": "66761c006253617e9ebb44a691470943cb3537e758a887d123e9550fc156f11d",
+    "alignment_status": "sequential_sampler_and_label_order_checked"
+}

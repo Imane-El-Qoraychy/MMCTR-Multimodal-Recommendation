@@ -1,0 +1,55 @@
+{
+  "experiment": "Task1_Task2_Cascade",
+  "dataset": "MicroLens_1M_x2",
+  "embeddings": "task1_custom_frozen",
+  "validation_auc": 0.8073735789745173,
+  "validation_logloss": 0.3961113109537654,
+  "best_epoch": 2,
+  "train_rows": 6155540,
+  "train_rows_by_epoch": [
+    6155540,
+    6155540,
+    6155540,
+    6155540,
+    6155540
+  ],
+  "validation_rows": 340220,
+  "train_seconds": 2056.841276407242,
+  "model_config": {
+    "item_id_dim": 32,
+    "tag_dim": 32,
+    "multimodal_projection_dim": 64,
+    "side_dim": 16,
+    "d_model": 128,
+    "heads": 4,
+    "transformer_layers": 1,
+    "feedforward_dim": 256,
+    "cross_layers": 3,
+    "cross_rank": 64,
+    "deep_dims": [
+      256,
+      128
+    ],
+    "dropout": 0.1,
+    "architecture": "dien",
+    "dien_hidden": 64,
+    "relation_aware": false
+  },
+  "training_config": {
+    "batch_size": 1024,
+    "eval_batch_size": 2048,
+    "epochs": 10,
+    "patience": 3,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 5.0,
+    "mixed_precision": true,
+    "aux_weight": 0.1
+  },
+  "catalog_sha256": "0a3ffd00c69c1319be6b38330fb1887e2ff6d8a3ad69eaf9e60269dfe9854787",
+  "seed": 20242025,
+  "checkpoint": "/kaggle/working/task1_task2_cascade/best_ctr.pt",
+  "history_path": "/kaggle/working/task1_task2_cascade/training_history.csv",
+  "trainable_parameters": 3804001,
+  "frozen_parameters": 11739904
+}

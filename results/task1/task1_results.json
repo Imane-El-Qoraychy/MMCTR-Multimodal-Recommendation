@@ -1,0 +1,21 @@
+{
+    "experiment": "Task1_graph_DIN",
+    "dataset": "MicroLens_1M_x2",
+    "auc": 0.8003197852208335,
+    "logloss": 0.4013993205185798,
+    "train_rows": 6155540,
+    "valid_rows": 340220,
+    "din_embedding_dim": 32,
+    "best_epoch": 3,
+    "epochs_completed": 6,
+    "item2vec_seconds": 185.447755782,
+    "graph_seconds": 27.41694561399993,
+    "din_seconds": 3102.856,
+    "trainable_parameters": 4567298,
+    "frozen_parameters": 0,
+    "official_commit": "0a61d58fd661fdd2a1a3e91c7d0d8321a8de4b20",
+    "alignment_status": "verified",
+    "total_training_seconds": 3315.720701396,
+    "validation_shuffle": false,
+    "train_shuffle": true
+}

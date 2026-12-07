@@ -1,0 +1,9 @@
+{
+    "seconds": 3578.301,
+    "trainable": 4567298,
+    "frozen": 0,
+    "checkpoint": "/kaggle/working/baseline/temporary/WWW2025_MMCTR_Challenge/checkpoints/MicroLens_1M_x2/DIN_MicroLens_1M_x2_001_b581298d.model",
+    "auc": 0.7672484004765668,
+    "logloss": 0.42400729098799417,
+    "retrained": true
+}

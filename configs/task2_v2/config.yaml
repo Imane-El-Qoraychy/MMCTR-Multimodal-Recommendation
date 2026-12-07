@@ -1,0 +1,32 @@
+dataset:
+  version: MicroLens_1M_x2
+  input_root: /kaggle/input/notebooks/imanedsdl/01-data-exploration-mmctr/mmctr
+seed: 20242025
+model:
+  item_id_dim: 32
+  tag_dim: 32
+  multimodal_projection_dim: 64
+  side_dim: 16
+  d_model: 128
+  heads: 4
+  transformer_layers: 1
+  feedforward_dim: 256
+  cross_layers: 3
+  cross_rank: 64
+  deep_dims:
+  - 256
+  - 128
+  dropout: 0.1
+  architecture: dien
+  dien_hidden: 64
+  relation_aware: false
+training:
+  batch_size: 1024
+  eval_batch_size: 2048
+  epochs: 10
+  patience: 3
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  grad_clip: 5.0
+  mixed_precision: true
+  aux_weight: 0.1

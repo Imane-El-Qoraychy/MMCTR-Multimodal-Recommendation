@@ -1,0 +1,54 @@
+{
+  "experiment": "Task2_V2_DIEN_DCNv2",
+  "dataset": "MicroLens_1M_x2",
+  "model": "DIEN + DCNv2 low rank",
+  "validation_auc": 0.7911185760619124,
+  "validation_logloss": 0.4090079855416136,
+  "best_epoch": 3,
+  "train_rows": 6155540,
+  "valid_rows": 340220,
+  "train_rows_by_epoch": [
+    6155540,
+    6155540,
+    6155540,
+    6155540,
+    6155540,
+    6155540
+  ],
+  "catalog_sha256": "4adc34270213807f98c54fa7a6b579bbb3438075bf8c8ccd6f8fca958854f0bf",
+  "seed": 20242025,
+  "embeddings": "official_frozen",
+  "relation_aware": false,
+  "checkpoint_path": "/kaggle/working/task2_v2/best_ctr.pt",
+  "model_config": {
+    "item_id_dim": 32,
+    "tag_dim": 32,
+    "multimodal_projection_dim": 64,
+    "side_dim": 16,
+    "d_model": 128,
+    "heads": 4,
+    "transformer_layers": 1,
+    "feedforward_dim": 256,
+    "cross_layers": 3,
+    "cross_rank": 64,
+    "deep_dims": [
+      256,
+      128
+    ],
+    "dropout": 0.1,
+    "architecture": "dien",
+    "dien_hidden": 64,
+    "relation_aware": false
+  },
+  "training_config": {
+    "batch_size": 1024,
+    "eval_batch_size": 2048,
+    "epochs": 10,
+    "patience": 3,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip": 5.0,
+    "mixed_precision": true,
+    "aux_weight": 0.1
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "dataset": "reczoo/MicroLens_1M_x2",
+  "files": {
+    "train.parquet": {
+      "rows": 6155540,
+      "bytes": 252270238
+    },
+    "valid.parquet": {
+      "rows": 340220,
+      "bytes": 43875159
+    },
+    "test_unlabeled.parquet": {
+      "rows": 343025,
+      "bytes": 45130626
+    },
+    "item_info.parquet": {
+      "rows": 91718,
+      "bytes": 52940050
+    },
+    "item_raw_feature.parquet": {
+      "rows": 91717,
+      "bytes": 619389237
+    }
+  },
+  "columns": {
+    "train": {
+      "user": "user_id",
+      "item": "item_id",
+      "history": "hist_seq",
+      "label": "label",
+      "timestamp": "timestamp",
+      "history_time": "hist_seq_ts",
+      "likes": "likes_level",
+      "views": "views_level"
+    },
+    "valid": {
+      "user": "user_id",
+      "item": "item_id",
+      "history": "hist_seq",
+      "label": "label",
+      "timestamp": "timestamp",
+      "history_time": "hist_seq_ts",
+      "likes": "likes_level",
+      "views": "views_level"
+    },
+    "test_unlabeled": {
+      "user": "user_id",
+      "item": "item_id",
+      "history": "hist_seq",
+      "label": "label",
+      "timestamp": "timestamp",
+      "history_time": "hist_seq_ts",
+      "likes": "likes_level",
+      "views": "views_level"
+    }
+  },
+  "missing": {
+    "train.parquet": {
+      "user_id": 0,
+      "item_id": 0,
+      "timestamp": 0,
+      "hist_seq": 0,
+      "hist_seq_ts": 0,
+      "label": 0,
+      "likes_level": 0,
+      "views_level": 0
+    },
+    "valid.parquet": {
+      "user_id": 0,
+      "item_id": 0,
+      "timestamp": 0,
+      "hist_seq": 0,
+      "hist_seq_ts": 0,
+      "label": 0,
+      "likes_level": 0,
+      "views_level": 0
+    },
+    "test_unlabeled.parquet": {
+      "user_id": 0,
+      "item_id": 0,
+      "timestamp": 0,
+      "hist_seq": 0,
+      "hist_seq_ts": 0,
+      "label": 343025,
+      "likes_level": 0,
+      "views_level": 0
+    },
+    "item_info.parquet": {
+      "item_id": 0,
+      "item_tags": 0,
+      "item_emb_d128": 0
+    },
+    "item_raw_feature.parquet": {
+      "item_id": 0,
+      "item_title": 0,
+      "item_tags": 0,
+      "likes_level": 0,
+      "views_level": 0,
+      "txt_emb_BERT": 0,
+      "img_emb_CLIPRN50": 0,
+      "item_title_cn": 0
+    }
+  },
+  "duplicates_estimated": {
+    "train": 0,
+    "valid": 0,
+    "test_unlabeled": 0
+  },
+  "padding": {
+    "train": {
+      "left": 5974030,
+      "no_padding": 181510
+    },
+    "valid": {
+      "left": 331655,
+      "no_padding": 8565
+    },
+    "test_unlabeled": {
+      "left": 331675,
+      "no_padding": 11350
+    }
+  },
+  "chronology": {
+    "train": {
+      "checked": 6155540,
+      "violations": 0
+    },
+    "valid": {
+      "checked": 340220,
+      "violations": 0
+    },
+    "test_unlabeled": {
+      "checked": 343025,
+      "violations": 0
+    }
+  },
+  "embeddings": {
+    "bert": {
+      "dimension": 768,
+      "items": 91717,
+      "zero_real": 0,
+      "rms_norm": 13.693140983581543
+    },
+    "clip": {
+      "dimension": 1024,
+      "items": 91717,
+      "zero_real": 0,
+      "rms_norm": 2.208425998687744
+    },
+    "official": {
+      "dimension": 128,
+      "items": 91717,
+      "zero_real": 0,
+      "rms_norm": 3.291186571121216
+    }
+  },
+  "user_overlap": {
+    "train_valid": 0,
+    "train_test_unlabeled": 0,
+    "valid_test_unlabeled": 0
+  },
+  "splits": {
+    "train": {
+      "rows": 6155540,
+      "users": 900000,
+      "labels": {
+        "0": 4924432,
+        "1": 1231108
+      },
+      "history_lengths": [
+        0,
+        0,
+        0,
+        0,
+        1256420,
+        813815,
+        556490,
+        395780,
+        504990,
+        382635,
+        297180,
+        233095,
+        185135,
+        150615,
+        124110,
+        102935,
+        85510,
+        99835,
+        83710,
+        71440,
+        61550,
+        54060,
+        47280,
+        41075,
+        35750,
+        31055,
+        34995,
+        31370,
+        27985,
+        25160,
+        22325,
+        20240,
+        18310,
+        16155,
+        14820,
+        15885,
+        14400,
+        13410,
+        12190,
+        11135,
+        10310,
+        9585,
+        8800,
+        8175,
+        8880,
+        8325,
+        7590,
+        6995,
+        6420,
+        6105,
+        181510
+      ]
+    },
+    "valid": {
+      "rows": 340220,
+      "users": 50000,
+      "labels": {
+        "0": 272176,
+        "1": 68044
+      },
+      "history_lengths": [
+        0,
+        0,
+        0,
+        0,
+        70330,
+        45375,
+        30890,
+        21530,
+        27710,
+        20915,
+        16265,
+        13035,
+        10650,
+        8280,
+        6745,
+        5775,
+        4805,
+        5560,
+        4835,
+        4145,
+        3775,
+        3180,
+        2665,
+        2160,
+        1975,
+        1755,
+        1915,
+        1690,
+        1520,
+        1320,
+        1255,
+        1170,
+        1060,
+        980,
+        885,
+        870,
+        765,
+        665,
+        620,
+        530,
+        550,
+        495,
+        450,
+        385,
+        475,
+        395,
+        380,
+        325,
+        345,
+        255,
+        8565
+      ]
+    },
+    "test_unlabeled": {
+      "rows": 343025,
+      "users": 50000,
+      "labels": {},
+      "history_lengths": [
+        0,
+        0,
+        0,
+        0,
+        70855,
+        44785,
+        30240,
+        22260,
+        28095,
+        21190,
+        16020,
+        12770,
+        10470,
+        8465,
+        6770,
+        5565,
+        4800,
+        5515,
+        4680,
+        4035,
+        3530,
+        2930,
+        2560,
+        2295,
+        2090,
+        1910,
+        1990,
+        1725,
+        1460,
+        1380,
+        1245,
+        1160,
+        1040,
+        940,
+        800,
+        840,
+        755,
+        660,
+        640,
+        605,
+        610,
+        540,
+        520,
+        480,
+        500,
+        435,
+        435,
+        380,
+        370,
+        335,
+        11350
+      ]
+    }
+  }
+}

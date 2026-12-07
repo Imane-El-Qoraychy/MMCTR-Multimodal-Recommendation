@@ -1,0 +1,44 @@
+dataset: MicroLens_1M_x2
+catalog_size: 91718
+notebook01_root: ''
+train_rows: 6155540
+valid_rows: 340220
+sql_memory: 4GB
+sql_threads: 2
+pair_read_rows: 262144
+item2vec:
+  dim: 128
+  window: 3
+  negatives: 5
+  epochs: 2
+  batch_size: 8192
+  learning_rate: 0.003
+  seed: 42
+pca:
+  bert_dim: 32
+  clip_dim: 32
+  item2vec_dim: 64
+  svd_solver: randomized
+  random_state: 42
+  n_oversamples: 10
+  iterated_power: 4
+graph:
+  window: 1
+  hops: 2
+  hidden_dim: 128
+  output_dim: 128
+  epochs: 3
+  batch_size: 8192
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  temperature: 0.2
+  residual_weight: 0.5
+  anchor_weight: 0.1
+  gradient_clip: 5
+  seed: 42
+din:
+  embedding_regularizer: 1.0e-06
+  net_regularizer: 0
+  net_dropout: 0.1
+  learning_rate: 0.001
+  batch_size: 1024

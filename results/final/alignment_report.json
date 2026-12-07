@@ -1,0 +1,42 @@
+{
+  "Baseline DIN": {
+    "saved_identifiers_checked": [
+      "row_id",
+      "user_id",
+      "item_id",
+      "timestamp"
+    ],
+    "labels_match": true,
+    "status": "saved_ids_match"
+  },
+  "Task 1": {
+    "saved_identifiers_checked": [
+      "row_id",
+      "user_id",
+      "item_id",
+      "timestamp"
+    ],
+    "labels_match": true,
+    "status": "saved_ids_match"
+  },
+  "Task 2 V1": {
+    "saved_identifiers_checked": [
+      "row_id",
+      "user_id",
+      "item_id",
+      "timestamp"
+    ],
+    "labels_match": true,
+    "status": "saved_ids_match"
+  },
+  "Task 2 V2": {
+    "saved_identifiers_checked": [],
+    "labels_match": true,
+    "status": "sequential_pipeline_and_labels_only"
+  },
+  "Cascade": {
+    "saved_identifiers_checked": [],
+    "labels_match": true,
+    "status": "sequential_pipeline_and_labels_only"
+  }
+}

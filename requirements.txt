@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pyarrow
+PyYAML
+psutil
+modelscope
+ipython
+torch
+duckdb==1.4.3
+fuxictr==2.3.10

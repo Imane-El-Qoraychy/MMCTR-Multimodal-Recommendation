@@ -1,0 +1,24 @@
+dataset: MicroLens_1M_x2
+expected:
+  train: 6155540
+  valid: 340220
+  test: 343025
+  items: 91718
+inputs:
+  notebook01_root: null
+  task1_root: null
+  task2_root: null
+  cascade_root: null
+  baseline_root: null
+  task2_v1_root: null
+evaluation:
+  threshold: 0.5
+  calibration_bins: 10
+  bootstrap_repetitions: 1000
+  bootstrap_seed: 42
+submission:
+  prediction_column: Task1&2
+  id_column: ID
+  use_test_id_if_present: true
+  csv_name: prediction.csv
+  zip_name: submission_task1_task2.zip

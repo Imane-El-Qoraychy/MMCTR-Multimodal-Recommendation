@@ -1,0 +1,33 @@
+dataset: MicroLens_1M_x2
+catalog_size: 91718
+tag_vocab: 11740
+max_history: 50
+max_tags: 5
+side_vocab: 11
+train_rows: 6155540
+valid_rows: 340220
+model:
+  item_id_dim: 32
+  tag_dim: 32
+  multimodal_projection_dim: 64
+  side_dim: 16
+  d_model: 128
+  dien_hidden: 64
+  cross_layers: 3
+  cross_rank: 64
+  deep_dims:
+  - 256
+  - 128
+  dropout: 0.1
+training:
+  seed: 20242025
+  batch_size: 1024
+  eval_batch_size: 2048
+  epochs: 10
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  auxiliary_weight: 0.1
+  gradient_clip: 5
+  patience: 3
+  mixed_precision: true
+  num_workers: 0

@@ -1,0 +1,19 @@
+dataset: reczoo/MicroLens_1M_x2
+seed: 42
+catalog_size: 91718
+max_history: 50
+batch_rows: 16384
+expected_rows:
+  train: 6155540
+  valid: 340220
+  test_unlabeled: 343025
+expected_users:
+  train: 900000
+  valid: 50000
+  test_unlabeled: 50000
+dimensions:
+  bert: 768
+  clip: 1024
+  official: 128
+data_root: /kaggle/working/mmctr/data
+prepared_root: /kaggle/working/mmctr/prepared
