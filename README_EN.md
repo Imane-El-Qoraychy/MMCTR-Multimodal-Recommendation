@@ -217,6 +217,14 @@ src/         Exported source code
 results/     Metrics, training histories and reports
 figures/     Scientific figures
 ```
+## Video Presentation
+
+Overview of the MM-CTR project: proposed contributions, detailed architectures, and experimental results.
+
+[![YouTube](https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/IUzmmm-Bg-E)
+[![GitHub Release](https://img.shields.io/badge/GitHub-Download-24292E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Imane-El-Qoraychy/MMCTR-Multimodal-Recommendation/releases/tag/v1.0.0)
+
+The original-quality video is available in the GitHub Releases section.
 
 ## 7. References
 
