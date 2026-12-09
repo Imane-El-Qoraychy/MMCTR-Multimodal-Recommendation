@@ -224,7 +224,7 @@ Présentation du projet MM-CTR : contributions proposées, architectures détail
 [![YouTube](https://img.shields.io/badge/YouTube-Regarder-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/IUzmmm-Bg-E)
 [![GitHub Release](https://img.shields.io/badge/GitHub-Télécharger-24292E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Imane-El-Qoraychy/MMCTR-Multimodal-Recommendation/releases/tag/v1.0.0)
 
-La vidéo est également disponible en qualité originale sur Google Drive et GitHub Releases.
+La vidéo est également disponible en qualité originale sur GitHub Releases.
 ## 7. Références
 
 [BERT](https://arxiv.org/abs/1810.04805) · [CLIP](https://arxiv.org/abs/2103.00020) · [Item2Vec](https://arxiv.org/abs/1603.04259) · [LightGCN](https://arxiv.org/abs/2002.02126) · [DIN](https://arxiv.org/abs/1706.06978) · [DIEN](https://arxiv.org/abs/1809.03672) · [DCNv2](https://arxiv.org/abs/2008.13535)
